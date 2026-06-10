@@ -4,7 +4,8 @@ NestJS REST API for phone-number authentication with JWT, OTP verification, Post
 
 ## Implementation Notes
 
-The original assessment mentions NodeJS, ExpressJS, PostgreSQL, and Sequelize ORM or an equivalent ORM. This solution uses:
+The original assessment mentions NodeJS, ExpressJS, PostgreSQL, and Sequelize ORM or an equivalent ORM. However, I have used NestJS which is very similar to ExpressJS. 
+This solution uses:
 
 - **NestJS** as the NodeJS backend framework. NestJS runs on top of an HTTP platform adapter and provides controllers, services, guards, pipes, filters, and interceptors.
 - **Fastify adapter** for the HTTP server.
@@ -79,3 +80,5 @@ npm run format
 npx tsc --noEmit --incremental false
 npm run build
 ```
+
+N.B. The NestJS approach can easily be converted to use ExpressJS given some more time.

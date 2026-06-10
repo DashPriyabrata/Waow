@@ -1,0 +1,1 @@
+Uploaded profile image files will be saved to this folder.
