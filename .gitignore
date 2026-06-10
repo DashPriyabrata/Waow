@@ -22,3 +22,19 @@ lerna-debug.log*
 # temp directory
 .temp
 .tmp
+
+# prisma
+/generated/prisma
+
+# Lint outputs (temporary debugging artifacts)
+*_lint.json
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE - VS
+.vs
